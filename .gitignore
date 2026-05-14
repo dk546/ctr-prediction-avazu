@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+*.pyc
+data/*.csv
+data/*.zip
+data/*.gz
+data/*.parquet
+data/raw/
+data/processed/
+kaggle.json
+.DS_Store
